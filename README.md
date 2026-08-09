@@ -16,6 +16,26 @@ A production order-management platform for importing and synchronizing orders, m
 
 [Read the technical case study](./case-studies/order-manager/README.md)
 
+### Smart Shop
+
+A production collaborative shopping platform with shared lists, user and group permissions, a managed product catalog, meal planning, recurring items, and real-time workspace updates.
+
+**My responsibility:** full-stack implementation, PostgreSQL data model, authentication and authorization, secure cloud deployment, mobile experience, automated testing, and production release controls.
+
+**Technology:** JavaScript, Node.js, Express 5, PostgreSQL, Google OAuth, Server-Sent Events, PWA, Docker, Railway, GitHub Actions, and Playwright.
+
+[Read the technical case study](./case-studies/smart-shop/README.md)
+
+### Supplier Control Center
+
+A solution architecture for normalizing supplier reports, preserving source lineage, reconciling payments and deliveries, and presenting controlled business views in Excel.
+
+**Current stage:** architecture and implementation plan. It is intentionally presented as solution design, not as a completed production system.
+
+**Technology:** Python-oriented import pipeline, PostgreSQL, Railway, Excel Power Query, SHA-256 duplicate detection, least-privilege database roles, and audit logging.
+
+[Read the solution design case study](./case-studies/supplier-control-center/README.md)
+
 ## Engineering focus
 
 - Full-stack web applications and internal operational systems
@@ -36,7 +56,10 @@ Professional contact details are available in my CV.
 
 אני מפתח מערכות Web מקצה לקצה, משלב הדרישות העסקיות ועד סביבת הייצור: חוויית משתמש, שרת, מודל נתונים, אינטגרציות, אבטחת מידע, בדיקות אוטומטיות ופריסה בענן.
 
-הפרויקט המרכזי המוצג כאן הוא **Order Manager**, מערכת תפעולית לניהול הזמנות, שילוח, איסוף עצמי ותקשורת עם לקוחות.
+תיק העבודות כולל מוצר לניהול הזמנות, פלטפורמת קניות שיתופית ותכנון מערכת בקרה לדוחות ספקים.
 
 [לקריאת תיאור הפרויקט והארכיטקטורה](./case-studies/order-manager/README_HE.md)
+
+- [Smart Shop - תיאור טכני](./case-studies/smart-shop/README_HE.md)
+- [Supplier Control Center - תכנון פתרון](./case-studies/supplier-control-center/README_HE.md)
 
